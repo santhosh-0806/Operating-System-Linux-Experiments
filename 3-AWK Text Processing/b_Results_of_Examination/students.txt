@@ -1,0 +1,9 @@
+# Examination Data
+# Format: RollNo  Name  Sub1  Sub2  Sub3  Sub4  Sub5
+RollNo Name OS CN DBMS DS ADA
+101 Alice 75 82 90 68 77
+102 Bob 45 38 55 42 60
+103 Charlie 88 91 79 85 93
+104 Diana 55 60 48 72 50
+105 Eve 30 45 55 40 38
+106 Frank 70 75 80 65 85

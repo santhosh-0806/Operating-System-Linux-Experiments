@@ -1,0 +1,8 @@
+# Sample Employee Data
+# Format: EmpID  Name  HoursWorked  HourlyRate
+EmpID Name Hours Rate
+E001 Alice 40 250
+E002 Bob 38 300
+E003 Charlie 45 220
+E004 Diana 42 280
+E005 Eve 35 310
